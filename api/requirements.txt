@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+pyTelegramBotAPI
+firebase-admin
